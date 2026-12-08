@@ -18,19 +18,10 @@ This C program runs on a PIC18F57Q43 Curiosity Nano and was built with MPLAB X a
  *   RD1  D2 yellow LED  - something is drawing current from J5
  *   RC6  UART TX (J9 pin 1), 115200 8N1
  */
-#pragma config FEXTOSC = OFF
-#pragma config RSTOSC = HFINTOSC_64MHZ
-#pragma config WDTE = OFF
 
-#include <xc.h>
-#include <stdint.h>
-#include <stdio.h>
-
-#define _XTAL_FREQ 64000000UL
-
-#define LOAD_ON_MA   100   /* yellow LED threshold */
-#define OVER_MA     2500   /* red LED threshold    */
-#define CLEAR_MA    2300   /* red LED turns off below this */
+*define LOAD_ON_MA   100   /* yellow LED threshold */
+*define OVER_MA     2500   /* red LED threshold    */
+*define CLEAR_MA    2300   /* red LED turns off below this */
 
 static void init(void)
 {
