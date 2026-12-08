@@ -4,17 +4,20 @@ title: Microcontroller code
 
 This C program runs on a PIC18F57Q43 Curiosity Nano and was built with MPLAB X and the XC8 compiler. It monitors the current drawn from the board's 5 V motor output by reading a 0.1 Ω sense resistor, amplified by an op amp, with the microcontroller's analog-to-digital converter. Sixteen readings are averaged to reduce noise and converted to milliamps. A yellow LED shows that a load is drawing current (100 mA or more), and a red LED warns of high current (2.5 A or more). The measured value is also sent over UART at 115200 baud twice a second through the ribbon cable connector. The firmware only monitors and reports; the power outputs are controlled by the hardware and stay on whenever 12 V is applied.
 
-/
-Power board monitor - PIC18F57Q43 Curiosity Nano, MPLAB XC8
- 
-  J4, J5 and J6 are on whenever 12 V is on J1. This program only
- watches the J5 motor current and reports it. It cannot switch power off.
- 
-   RA0  current sense (1.1 V per amp)
-   RD0  D1 red LED     - motor current too high
-   RD1  D2 yellow LED  - something is drawing current from J5
-   RC6  UART TX (J9 pin 1), 115200 8N1
- /
+
+## Code 
+/*
+ * Power board monitor - PIC18F57Q43 Curiosity Nano, MPLAB XC8
+ *
+ * Power on J4, J5 and J6 is hardwired: it is on whenever 12 V is on J1.
+ * This program only watches the motor 5 V current (J5) and reports it.
+ * It CANNOT switch any output off.
+ *
+ *   RA0  current sense (0.1 ohm x gain of 11 = 1.1 V per amp)
+ *   RD0  D1 red LED     - motor current too high
+ *   RD1  D2 yellow LED  - something is drawing current from J5
+ *   RC6  UART TX (J9 pin 1), 115200 8N1
+ */
 #pragma config FEXTOSC = OFF
 #pragma config RSTOSC = HFINTOSC_64MHZ
 #pragma config WDTE = OFF
