@@ -1,6 +1,5 @@
 ---
-title: Microcontroller code
-## Overview
+## Microcontroller Code
 
 This C program runs on a PIC18F57Q43 Curiosity Nano and was built with MPLAB X and the XC8 compiler. It monitors the current drawn from the board's 5 V motor output by reading a 0.1 Ω sense resistor, amplified by an op amp, with the microcontroller's analog-to-digital converter. Sixteen readings are averaged to reduce noise and converted to milliamps. A yellow LED shows that a load is drawing current (100 mA or more), and a red LED warns of high current (2.5 A or more). The measured value is also sent over UART at 115200 baud twice a second through the ribbon cable connector. The firmware only monitors and reports; the power outputs are controlled by the hardware and stay on whenever 12 V is applied.
 
