@@ -102,6 +102,7 @@ void main(void)
         __delay_ms(500);
     }
 }
-![PBB](New_PCB.png){style width:"350" height:"300;"}
+
+![PBB](PCB_3D.png){style width:"350" height:"300;"}
 **Figure:** Here is my PCB.
 
