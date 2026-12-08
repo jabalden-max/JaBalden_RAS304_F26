@@ -107,5 +107,5 @@ void main(void)
 }
 
 ![PBB](PCB_3D.png){style width:"350" height:"300;"}
-**Figure:** Here is my PCB.
+**Figure:** This is a 3D view of my PCB.
 
