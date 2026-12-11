@@ -11,7 +11,7 @@ This page lists every part on the power board schematic (`TEST_304.kicad_sch`): 
 
 ## Bill of Materials
 
-*Table 1: PCB parts *
+*Table 1: PCB parts*
 
 | **Part Name/Description** | **Qty** | **Unit Cost** | **Total Cost** | **Manufacturer** | **Manufacturer #** | **Vendor Link** | **Datasheet Link** | **Schematic Reference Designators** |
 |:--------------------|:----|:---------------|:-----|:--------|:-----|:-----|:----|:-----|
@@ -49,7 +49,7 @@ This page lists every part on the power board schematic (`TEST_304.kicad_sch`): 
 
 **PCB subtotal: $36.94**
 
-*Table 2: Breadboard-compatible versions *
+*Table 2: Breadboard-compatible versions*
 
 | **Part Name/Description** | **Qty** | **Unit Cost** | **Total Cost** | **Manufacturer** | **Manufacturer #** | **Vendor Link** | **Datasheet Link** | **Schematic Reference Designators** |
 |:--------------------|:----|:---------------|:-----|:--------|:-----|:-----|:----|:-----|
@@ -71,13 +71,13 @@ This page lists every part on the power board schematic (`TEST_304.kicad_sch`): 
 | 10uH 4A radial through-hole inductor | 1 | $1.50 | $1.50 | Bourns | 2100LL-100-H-RC (verify) | [DigiKey](https://www.digikey.com/en/products/result?keywords=2100LL-100-H-RC) | [DataSheet](https://www.bourns.com/docs/Product-Datasheets/2100ll_series.pdf) | L1 (BB) |
 | Breadboard-friendly 2.1mm barrel jack | 1 | $1.00 | $1.00 | Adafruit | 373 (verify) | [DigiKey](https://www.digikey.com/en/products/result?keywords=373) | see vendor page | J1 (BB) |
 | SPDT slide switch, through-hole | 1 | $0.70 | $0.70 | E-Switch | EG1218 (verify) | [DigiKey](https://www.digikey.com/en/products/result?keywords=EG1218) | [DataSheet](https://configured-product-images.s3.amazonaws.com/Datasheets/EG.pdf) | SW1 (BB) |
-| MCP6002 dual op amp DIP-8 | 1 | $0.55 | $0.55 | Microchip | MCP6002-I/P | [DigiKey](https://www.digikey.com/en/products/result?keywords=MCP6002-I%2FP) | [DataSheet]([https://configured-product-images.s3.amazonaws.com/Datasheets/EG.pdf](https://ww1.microchip.com/downloads/en/DeviceDoc/MCP6001-1R-1U-2-4-1-MHz-Low-Power-Op-Amp-DS20001733L.pdf)) | U2 (BB) |
-| (PA0085C)SOT-23-6 to DIP-6 adapter (for TPS54302) | 1 | $3.00 | $3.00 | Chip Quik | SMD-SOT236 (verify) | [DigiKey](https://www.digikey.com/en/products/result?keywords=SMD-SOT236) | [DataSheet]([https://www.ti.com/lit/ds/symlink/ref3212.pdf?ts=1793620850736](https://www.chipquik.com/datasheets/PA0085C.pdf)) | U3 (BB) |
+| MCP6002 dual op amp DIP-8 | 1 | $0.55 | $0.55 | Microchip | MCP6002-I/P | [DigiKey](https://www.digikey.com/en/products/result?keywords=MCP6002-I%2FP) | [DataSheet](https://ww1.microchip.com/downloads/en/DeviceDoc/MCP6001-1R-1U-2-4-1-MHz-Low-Power-Op-Amp-DS20001733L.pdf) | U2 (BB) |
+| (PA0085C)SOT-23-6 to DIP-6 adapter (for TPS54302) | 1 | $3.00 | $3.00 | Chip Quik | SMD-SOT236 (verify) | [DigiKey](https://www.digikey.com/en/products/result?keywords=SMD-SOT236) | [DataSheet](https://www.chipquik.com/datasheets/PA0085C.pdf) | U3 (BB) |
 
 **BB subtotal: $12.60**
 
 **Estimated total: $49.54** 
-![](JB_BOM.png){style width: "2000"}
+![](JB_BOM.png){ width="100%" }
 
 ## Notes
 * The Curiosity Nano, 1N5822, LM7805 and 1x40 headers are already breadboard-compatible. XH connectors, IDC header and test points use plain 2.54 mm header pins on the breadboard (from the 1x40 strips).

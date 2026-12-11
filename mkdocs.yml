@@ -1,6 +1,6 @@
-site_name: RAS 304 Jose Data Sheet Template
+site_name: Jose Baldenegro - RAS 304 Datasheet
 site_url: https://jabalden-max.github.io/JaBalden_RAS304_F26/
-repo_url: https://github.com/ras-embedded-systems/RAS304DataSheetTemplate
+repo_url: https://github.com/jabalden-max/JaBalden_RAS304_F26
 edit_uri: edit/main/docs/
 theme:
   name: material
@@ -59,11 +59,8 @@ extra_javascript:
 not_in_nav: |
   static
   
-copyright: "Copyright &copy; 2025 team-name-here"
+copyright: "Copyright &copy; 2026 Jose Baldenegro"
 
 extra:
   generator: false
-  social:
-    - icon: fontawesome/regular/file-code
-      link: /2025_fall
-      name: 2023 Site    
+

@@ -1,10 +1,14 @@
 ---
-## Microcontroller Code
+title: Microcontroller Code
+---
+
+## Overview
 
 This C program runs on a PIC18F57Q43 Curiosity Nano and was built with MPLAB X and the XC8 compiler. It monitors the current drawn from the board's 5 V motor output by reading a 0.1 Ω sense resistor, amplified by an op amp, with the microcontroller's analog-to-digital converter. Sixteen readings are averaged to reduce noise and converted to milliamps. A yellow LED shows that a load is drawing current (100 mA or more), and a red LED warns of high current (2.5 A or more). The measured value is also sent over UART at 115200 baud twice a second through the ribbon cable connector. The firmware only monitors and reports; the power outputs are controlled by the hardware and stay on whenever 12 V is applied.
 
+## Code
 
-## Code 
+```c
 /*
  * Power board monitor - PIC18F57Q43 Curiosity Nano, MPLAB XC8
  *
@@ -17,10 +21,19 @@ This C program runs on a PIC18F57Q43 Curiosity Nano and was built with MPLAB X a
  *   RD1  D2 yellow LED  - something is drawing current from J5
  *   RC6  UART TX (J9 pin 1), 115200 8N1
  */
+#pragma config FEXTOSC = OFF
+#pragma config RSTOSC = HFINTOSC_64MHZ
+#pragma config WDTE = OFF
 
-*define LOAD_ON_MA   100   /* yellow LED threshold */
-*define OVER_MA     2500   /* red LED threshold    */
-*define CLEAR_MA    2300   /* red LED turns off below this */
+#include <xc.h>
+#include <stdint.h>
+#include <stdio.h>
+
+#define _XTAL_FREQ 64000000UL
+
+#define LOAD_ON_MA   100   /* yellow LED threshold */
+#define OVER_MA     2500   /* red LED threshold    */
+#define CLEAR_MA    2300   /* red LED turns off below this */
 
 static void init(void)
 {
@@ -95,7 +108,8 @@ void main(void)
         __delay_ms(500);
     }
 }
+```
 
-![PBB](PCB_3D.png){style width:"350" height:"300;"}
+![3D view of the PCB](PCB_3D.png){ width="100%" }
+
 **Figure:** This is a 3D view of my PCB.
-

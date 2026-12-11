@@ -30,8 +30,7 @@ to detect nearby obstacles, and a buzzer or speaker sounds an alert when an
 object comes within a set distance. The device is meant to be compact and
 energy-efficient so robotics companies can add it to existing robots.
 
-* My work supports this goal by [one sentence on your subsystem, e.g. "designing
-the portion of the system"]. The full project is described in the
+* My work supports this goal by designing the power distribution board. The full project is described in the
 [Team 105 report](https://ras304-f26-105.github.io/RAS304-F26-105/).
 
 
@@ -43,8 +42,10 @@ the portion of the system"]. The full project is described in the
 
 To find what you're looking for:
 
-- Overall structure of my subsystem: [Block Diagram](01-Block-Diagram/Block-Diagram/)
-- Why each part was chosen: [Component Selection](02-Component-Selection/Component-Selection/)
-- Parts and costs: [BOM](03-BOM/BOM/)
-- Wiring and connections: [Schematic](04-Schematic/schematic/)
-- Energy use and battery sizing: [Power Budget](05-Power-Budget/Power-Budget/)
+- Overall structure of my subsystem: [Block Diagram](01-Block-Diagram/Block-Diagram.md)
+- Why each part was chosen: [Component Selection](02-Component-Selection/Component-Selection.md)
+- Parts and costs: [BOM](03-BOM/BOM.md)
+- Wiring and connections: [Schematic](04-Schematic/schematic.md)
+- Energy use and battery sizing: [Power Budget](05-Power-Budget/Power-Budget.md)
+- Board layout: [PCB](06-PCB/06-PCB.md)
+- Firmware: [Microcontroller Code](07-Microcontroller-Code/Microcontroller-Code.md)
