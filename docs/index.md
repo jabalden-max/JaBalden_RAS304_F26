@@ -49,3 +49,4 @@ To find what you're looking for:
 - Energy use and battery sizing: [Power Budget](05-Power-Budget/Power-Budget.md)
 - Board layout: [PCB](06-PCB/06-PCB.md)
 - Firmware: [Microcontroller Code](07-Microcontroller-Code/Microcontroller-Code.md)
+- Planned improvements: [Hardware V2.0](08-Hardware-V2/Hardware-V2.md)
